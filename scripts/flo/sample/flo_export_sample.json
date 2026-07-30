@@ -1,0 +1,28 @@
+{
+  "user": {
+    "name": "Sample User",
+    "email": "sample@example.com",
+    "year_of_birth": 1992
+  },
+  "operational_data": {
+    "cycles": [
+      { "period_start_date": "2025-01-03", "period_end_date": "2025-01-07" },
+      { "period_start_date": "2025-01-31", "period_end_date": "2025-02-04" },
+      { "period_start_date": "2025-02-28", "period_end_date": "2025-03-03" }
+    ],
+    "point_events": [
+      { "date": "2025-01-03", "category": "Symptoms", "subcategory": "cramps" },
+      { "date": "2025-01-04", "category": "Mood", "subcategory": "low_energy" },
+      { "date": "2025-01-20", "category": "Ovulation", "subcategory": "test_positive" },
+      { "date": "2025-02-01", "category": "Symptoms", "subcategory": "headache" },
+      { "date": "2025-02-14", "category": "Mood", "subcategory": "energetic" }
+    ]
+  },
+  "notes": [
+    { "created_at": "2025-02-10", "text": "Started new vitamins" }
+  ],
+  "measurements": [
+    { "date": "2025-01-15", "weight_kg": 63.5 },
+    { "date": "2025-02-15", "weight_kg": 63.1 }
+  ]
+}
