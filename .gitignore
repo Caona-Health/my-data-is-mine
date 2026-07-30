@@ -12,6 +12,10 @@ docs/
 *.xml
 *.msg
 
+# The one exception: sample folders contain only handcrafted synthetic
+# files for testing the converters, never real exports.
+!scripts/*/sample/*.json
+
 # Converter output folders
 flo_converted/
 *_converted/
