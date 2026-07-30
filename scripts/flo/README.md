@@ -36,14 +36,6 @@ python3 convert_flo.py your-flo-export.json -o my-output-folder
 - `cycles.csv`: one row per menstrual cycle with start date, end date, period length, and cycle length, when the export contains cycle records.
 - `summary.txt`: a short overview of what was found, including the date range and the number of entries per category.
 
-## Try it out
-
-A small sample file with made-up data is included, so you can test the converter before your real export arrives:
-
-```
-python3 convert_flo.py sample/flo_export_sample.json
-```
-
 ## Notes
 
 - The script runs entirely on your computer. Your data is never uploaded anywhere.

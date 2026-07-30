@@ -27,5 +27,3 @@ All converters produce the same kind of output, so that later tools (like the pl
 - `events.csv`: one row per logged entry, with the columns `date`, `category`, `event`, `value`.
 - `cycles.csv`: one row per menstrual cycle, when the export contains cycle data.
 - `summary.txt`: a short human-readable overview of what was found.
-
-The reasoning behind this format is documented in [.claude/docs/adr/0001-csv-long-format-output.md](../.claude/docs/adr/0001-csv-long-format-output.md).

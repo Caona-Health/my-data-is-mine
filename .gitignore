@@ -1,0 +1,17 @@
+# Internal working documents, never for the public repository
+.claude/
+docs/
+
+# Data exports and anything derived from them must never be committed.
+# These patterns block the common export formats. If a file of one of
+# these types ever truly belongs in the repository, that is a conscious
+# decision made with git add -f, not an accident.
+*.json
+*.zip
+*.csv
+*.xml
+*.msg
+
+# Converter output folders
+flo_converted/
+*_converted/
